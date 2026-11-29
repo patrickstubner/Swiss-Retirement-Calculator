@@ -3,10 +3,15 @@
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach [SemVer](https://semver.org/lang/de/).
 Regel: Jeder Pull Request erhöht die Version in `package.json` (Patch: 1.0.1, 1.0.2 …; grössere Änderungen: Minor: 1.1.0, 1.2.0 …), siehe [CONTRIBUTING](CONTRIBUTING.md).
 
-## [1.4.8] - 2026-11-27
+## [1.4.9] - 2026-11-29
 
 ### Changed
-- Docs only: new `AGENTS.md` sections on branch hygiene, English GitHub issues, and English-on-GitHub for new commits (docs, comments, identifiers). Existing German docs and code are unchanged. Version bump 1.4.7 → 1.4.8 (required for every PR, including documentation). The app still calculates as before.
+- Docs only: new `AGENTS.md` sections on branch hygiene, English GitHub issues, and English-on-GitHub for new commits (docs, comments, identifiers), including the exception that user-facing UI strings may stay German or localized. German UI copy uses Swiss spelling (ss, not ß). Existing German docs and code are unchanged. Version bump 1.4.8 → 1.4.9 (required for every PR, including documentation). The app still calculates as before.
+
+## [1.4.8] - 2026-11-27
+
+### Added
+- Clickable redesign prototype under `prototype/` (static HTML, CSS and JavaScript; no calculation engine). It is excluded from the app lint, tests and production build. Preview: https://ruhestandsrechner-prototyp.pstubner.workers.dev/. Production GitHub Pages are unchanged. Source: tag `archive/prototype-redesign` (commit e228fe3, 24.11.2026).
 
 ## [1.4.7] - 2026-11-22
 

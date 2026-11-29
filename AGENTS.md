@@ -8,6 +8,7 @@
   - `src/core` (Rechenkern, rein)
   - `src/ui` (Oberfläche, Zustand)
   - `scripts/` (ESTV-Import, Guards)
+  - `prototype/` (clickable UX redesign proposal; not part of the production app, lint, tests or build. Preview: https://ruhestandsrechner-prototyp.pstubner.workers.dev/. Agents must not deploy the Worker.)
 - Architektur-Doku: ARCHITECTURE.md, ADRs noch nicht im Repo (siehe STATUS.md), Quellen in docs/quellen.md
 - Stand und Plan: STATUS.md
 
@@ -41,7 +42,7 @@
 
 ### Vor dem Start
 - Vor jedem Cloud-Agent-Start AGENTS.md, ARCHITECTURE.md und STATUS.md lesen. Sie müssen aktuell sein. Fehlt etwas oder ist es unklar: zuerst konkret nachfragen, keinen Cloud Agent starten.
-- Zuerst lokal arbeiten, mit den lokalen Tools. Für neue Features oder grössere Umbauten zuerst einen klickbaren Prototyp und eine klare Spezifikation, erst dann einen Cloud Agent.
+- Zuerst lokal arbeiten, mit den lokalen Tools. Für neue Features oder grössere Umbauten zuerst einen klickbaren Prototyp und eine klare Spezifikation, erst dann einen Cloud Agent. The current redesign prototype lives in `prototype/` (preview: https://ruhestandsrechner-prototyp.pstubner.workers.dev/). It may be committed on `main` as a static folder; do not ship it as the production Pages app, and do not run `wrangler deploy`.
 - Kontext schlank halten: Struktur-Fragen mit den Tools unten beantworten statt ganze Dateien zu lesen. STATUS.md nach jedem Arbeitspaket nachführen.
 - Pro grösserem Paket in STATUS.md festhalten: welche lokalen Tools genutzt wurden, wie viel Cloud-Agent-Nutzung das vermieden hat, Rückmeldung zu den Tools.
 - Keine Werte erfinden. Was nicht belegt ist, steht als «offen» da.
@@ -87,7 +88,7 @@ New working rules from the project owner are always added to `AGENTS.md` in ever
 New GitHub issues are always written in English, even when communication with the project owner is in German. Existing issues are left unchanged.
 
 ### Language on GitHub (27 November 2026)
-Everything committed to this repository is in English: code, identifiers and variable names, code comments, commit messages, PR titles and descriptions, issues, templates and all docs (README, AGENTS, ARCHITECTURE, STATUS, CHANGELOG, NOTICE, SECURITY, and others). This applies even when the owner speaks German. Chat with the owner stays German. Existing German docs and code are not translated or renamed ad hoc; that is coordinated separately per repo.
+Everything committed to this repository is in English: code, identifiers and variable names, code comments, commit messages, PR titles and descriptions, issues, templates and all docs (README, AGENTS, ARCHITECTURE, STATUS, CHANGELOG, NOTICE, SECURITY, and others). This applies even when the owner speaks German. Chat with the owner stays German. User-facing UI strings may stay German or otherwise localized. German UI copy uses Swiss spelling (ss, not ß). Source code, identifiers, comments and other committed text follow the Language on GitHub rule. Existing German docs and code are not translated or renamed ad hoc; that is coordinated separately per repo.
 
 ### Sicherheitsprüfung nach jeder Codeänderung
 Nach jeder Code-Erstellung oder -Änderung, **bevor weitergebaut wird**, kurz prüfen und im PR (Abschnitt «Sicherheit») bzw. in der `SECURITY`-Notiz des Repos festhalten:

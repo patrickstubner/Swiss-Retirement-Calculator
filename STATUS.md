@@ -1,9 +1,13 @@
-# STATUS.md – as of 27 November 2026, branch `docs/branch-hygiene`, base main da1633f (version 1.4.8)
+# STATUS.md – as of 29 November 2026, branch `docs/branch-hygiene`, base main 101a35ca (version 1.4.9)
 
-## Update 27 November 2026: branch hygiene and English-on-GitHub rules (version 1.4.8)
-Branch `docs/branch-hygiene` (open PR, do not merge until review is complete and the project owner approves). Docs only; no app code, no rule-data change.
-- `AGENTS.md`: new English sections on branch hygiene, English GitHub issues, and English for everything newly committed to GitHub (docs, comments, identifiers). Existing German text is unchanged.
-- Version 1.4.7 → 1.4.8 (required for every PR, including documentation), with CHANGELOG, README current-version line, and a line in `docs/SECURITY.md`.
+## Update 29 November 2026: branch hygiene and English-on-GitHub rules (version 1.4.9)
+Branch `docs/branch-hygiene`. Docs only; no app code, no rule-data change.
+- `AGENTS.md`: new English sections on branch hygiene, English GitHub issues, and English for everything newly committed to GitHub (docs, comments, identifiers). User-facing UI strings may stay German or otherwise localized. German UI copy uses Swiss spelling (ss, not ß). Existing German text is unchanged.
+- Version 1.4.8 → 1.4.9 (required for every PR, including documentation), with CHANGELOG, README current-version line, and a line in `docs/SECURITY.md`. Docs name only the base commit 101a35ca.
+
+## Addendum 27.11.2026: Redesign prototype in `prototype/` (Version 1.4.8)
+
+The clickable redesign prototype now lives in this repository under `prototype/`, taken from tag `archive/prototype-redesign` (commit e228fe3 of 24.11.2026). The HTML, CSS, JavaScript and icons are identical to the separate public repository that was created by mistake; that repository is left untouched. Preview: https://ruhestandsrechner-prototyp.pstubner.workers.dev/. The folder is excluded from app lint, tests and the production build. Production GitHub Pages are unchanged. No Worker deploy in this change. No cloud agent.
 
 
 ## Nachtrag 22.11.2026 (Nachmittag): Umstellung auf pnpm (Version 1.4.7)
