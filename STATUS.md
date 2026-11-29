@@ -1,4 +1,9 @@
-# STATUS.md – Stand 27.11.2026, Branch `feat/prototype-folder`, Basis main da1633f (Version 1.4.8)
+# STATUS.md – as of 29 November 2026, branch `docs/branch-hygiene`, base main 101a35ca (version 1.4.9)
+
+## Update 29 November 2026: branch hygiene and English-on-GitHub rules (version 1.4.9)
+Branch `docs/branch-hygiene`. Docs only; no app code, no rule-data change.
+- `AGENTS.md`: new English sections on branch hygiene, English GitHub issues, and English for everything newly committed to GitHub (docs, comments, identifiers). User-facing UI strings may stay German or otherwise localized. German UI copy uses Swiss spelling (ss, not ß). Existing German text is unchanged.
+- Version 1.4.8 → 1.4.9 (required for every PR, including documentation), with CHANGELOG, README current-version line, and a line in `docs/SECURITY.md`. Docs name only the base commit 101a35ca.
 
 ## Addendum 27.11.2026: Redesign prototype in `prototype/` (Version 1.4.8)
 
