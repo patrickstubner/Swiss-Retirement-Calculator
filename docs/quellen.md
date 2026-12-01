@@ -1,6 +1,6 @@
 # Quellen und verifizierte Werte – Ruhestandsrechner Schweiz
 
-Recherche-Stand: 24.09.2026 (freiwillige AHV/IV: 25.09.2026; Regeljahr 2027 DBG: 02.10.2026; AHV/BVG/3a Bundesratsentscheid: 05.10.2026, siehe Abschnitt 21). Alle Beträge in CHF. «OFFEN» = nicht aus einer offiziellen, aktuellen Quelle verifiziert. In diesem Fall darf der Wert in der App nicht fest eingebaut werden (Nutzereingabe oder Platzhalter mit Warnung).
+Recherche-Stand: 24.09.2026 (freiwillige AHV/IV: 25.09.2026; Regeljahr 2027 DBG: 02.10.2026; AHV/BVG/3a Bundesratsentscheid: 05.10.2026, siehe Abschnitt 21; Finanzierung 13. AHV-Rente MWST-Vorlage: 01.12.2026). Alle Beträge in CHF. «OFFEN» = nicht aus einer offiziellen, aktuellen Quelle verifiziert. In diesem Fall darf der Wert in der App nicht fest eingebaut werden (Nutzereingabe oder Platzhalter mit Warnung).
 
 Abkürzungen: MB = Merkblatt der Informationsstelle AHV/IV (ahv-iv.ch), mdJE = massgebendes durchschnittliches Jahreseinkommen, RA = Referenzalter, NE = Nichterwerbstätige.
 
@@ -12,7 +12,7 @@ Abkürzungen: MB = Merkblatt der Informationsstelle AHV/IV (ahv-iv.ch), mdJE = m
 | Maximale volle Altersrente | 2'520 / Monat (30'240 / Jahr) | dito | 1.1.2026 (unverändert seit 1.1.2025) |
 | Plafond Ehepaar (150% der Maximalrente) | 3'780 / Monat | dito; MB 3.01 https://www.ahv-iv.ch/p/3.01.d | 1.1.2026 |
 | 13. AHV-Rente | ab 2026, jährlich im Dezember, 1/12 der im Jahr ausbezahlten Altersrenten (nur Altersrenten, nicht IV-, Hinterlassenen- oder Kinderrenten) | https://www.bsv.admin.ch/de/umsetzung-13-ahv-rente ; BSV Beträge 2026 | 2026 |
-| Finanzierung der 13. Rente (MWST 8,1→8,5%) | Volksabstimmung 29.11.2026, frühestens ab 2028; hat keinen Einfluss auf die Rentenhöhe | https://www.bsv.admin.ch/de/umsetzung-13-ahv-rente | Stand 09/2026 |
+| Finanzierung der 13. Rente (MWST 8,1→8,5%) | Rejected by the people and the cantons at the federal vote of 29 November 2026: 55.20% No, 44.80% Yes (provisional official final result; double majority not reached). The planned VAT increase from 8.1% to 8.5% does not enter into force. No effect on the amount of the 13th AHV pension, which is first paid in December 2026. | https://abstimmungen.admin.ch/details?proposalId=6900 ; EDI, 29.11.2026 https://www.edi.admin.ch/de/volk-und-staende-lehnen-ahv-zusatzfinanzierung-ab ; BSV https://www.bsv.admin.ch/de/umsetzung-13-ahv-rente | 01.12.2026 |
 | Rentenformel (Art. 34 AHVG) | mdJE ≤ 36× Minimalrente (45'360): 0,74 × Min + 13/600 × mdJE; darüber: 1,04 × Min + 8/600 × mdJE; Minimum bis mdJE 15'120, Maximum ab 90'720 | https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de | geltendes Recht, 2026 |
 | Rententabellen (Skala 44, Stufen à 1'512) | 15'120→1'260; 30'240→1'588; 45'360→1'915; 60'480→2'117; 75'600→2'318; 90'720→2'520 | https://sozialversicherungen.admin.ch/de/d/6850/download | Rententabellen 2025, gültig bis zur nächsten Anpassung (auch 2026) |
 | Vollrente / Teilrente | Vollrente (Skala 44) bei lückenloser Beitragsdauer ab 1.1. nach dem 20. Geburtstag bis RA; pro fehlendes Beitragsjahr ca. 1/44 weniger (Skalen 1–43, Art. 52 AHVV); Auffüllen mit Jugendjahren möglich | MB 3.01 https://www.ahv-iv.ch/p/3.01.d ; AHVV Art. 52 | 1.1.2026 |

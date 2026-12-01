@@ -3,6 +3,11 @@
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach [SemVer](https://semver.org/lang/de/).
 Regel: Jeder Pull Request erhöht die Version in `package.json` (Patch: 1.0.1, 1.0.2 …; grössere Änderungen: Minor: 1.1.0, 1.2.0 …), siehe [CONTRIBUTING](CONTRIBUTING.md).
 
+## [1.4.10] - 2026-12-01
+
+### Changed
+- Docs only: `docs/quellen.md` now records that the federal decree on additional AHV funding through a VAT increase (8.1% to 8.5%) was rejected at the vote of 29 November 2026 (55.20% No, 44.80% Yes; provisional official final result). The 13th AHV pension amount is unchanged, so the app still calculates as before. Sources: abstimmungen.admin.ch proposal 6900 and the EDI release of 29.11.2026. Version bump 1.4.9 → 1.4.10 (required for every PR, including documentation).
+
 ## [1.4.9] - 2026-11-29
 
 ### Changed

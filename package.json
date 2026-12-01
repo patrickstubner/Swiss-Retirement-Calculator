@@ -1,6 +1,6 @@
 {
   "name": "ch-rentenrechner",
-  "version": "1.4.9",
+  "version": "1.4.10",
   "private": true,
   "description": "Ruhestandsrechner Schweiz: Ruhestands- und Verm\u00f6gensrechner f\u00fcr die Schweiz (statische Web-App)",
   "license": "MIT",

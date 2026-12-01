@@ -1,4 +1,12 @@
-# STATUS.md – as of 29 November 2026, branch `docs/branch-hygiene`, base main 101a35ca (version 1.4.9)
+# STATUS.md – as of 1 December 2026, branch `docs/ahv-13-vat-vote`, base main 01848942 (version 1.4.10)
+
+## Update 1 December 2026: 13th AHV pension VAT financing vote (version 1.4.10)
+Branch `docs/ahv-13-vat-vote`. Docs only; no app code, no rule-data change, no cloud agent (local tools only).
+- `docs/quellen.md` row «Finanzierung der 13. Rente (MWST 8,1→8,5%)» no longer lists the vote as pending. Official result, verified 01.12.2026: federal vote of 29 November 2026, rejected by the people and the cantons, 55.20% No / 44.80% Yes, provisional official final result, double majority not reached. Planned VAT increase 8.1% → 8.5% does not enter into force. No effect on the 13th AHV pension amount (first paid December 2026). Sources: https://abstimmungen.admin.ch/details?proposalId=6900 and EDI release of 29.11.2026 https://www.edi.admin.ch/de/volk-und-staende-lehnen-ahv-zusatzfinanzierung-ab. The BSV implementation page remains as background. The abstimmungen.admin.ch detail page also shows a heading «Abstimmung vom 28. November 2026» / «Vorläufiges amtliches Endresultat, 28. November 2026»; the vote date used here is 29 November 2026 as stated by the EDI (Sunday 29 November) and the dashboard path `/details/2026-11-29`.
+- `src/` and `src/rules/` do not contain this financing rule, so no calculation change.
+- Version 1.4.9 → 1.4.10 (required for every PR, including documentation), CHANGELOG, README current-version line, line in `docs/SECURITY.md`. Docs name only the base commit 01848942.
+- main also contains Dependabot PR #48 (merge 01848942, 01.12.2026): patch-only devDependency bumps, no app-code change. STATUS was previously still headed as the 1.4.9 branch on base 101a35ca.
+
 
 ## Update 29 November 2026: branch hygiene and English-on-GitHub rules (version 1.4.9)
 Branch `docs/branch-hygiene`. Docs only; no app code, no rule-data change.
