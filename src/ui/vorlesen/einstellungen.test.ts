@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { AUS_KEY, loescheLokal, VORLESEN_KEY } from '../state';
 import { bereinige, ladeEinstellungen, STANDARD_EINSTELLUNGEN, speichereEinstellungen } from './einstellungen';
 

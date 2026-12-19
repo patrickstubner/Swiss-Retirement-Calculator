@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { alsMarkdown, regeljahrDiff } from '../scripts/regeljahr-diff-lib.mjs';
 
 const knoten = (value: unknown, status = 'verifiziert', source = 'https://x', stand = '1.1.2026') => ({

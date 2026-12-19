@@ -2,7 +2,7 @@
  * Wohneigentum (Schema 7): Hebel auf dem Verkehrswert, separate Wohnkosten, Miete, Vermietung nach dem
  * Wegzug, Eigenmietwert bis 2028 und Verkauf mit Grundstückgewinnsteuer. Erfundene Beispielpersonen.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neuePerson, neuesWohneigentum, neuesWohnen, standardHaushalt } from '../data/defaults';
 import { KRISEN_DATEN, kriseNach, krisenOptionen } from '../data/krisen';
 import { ladeRegeln } from '../rules';

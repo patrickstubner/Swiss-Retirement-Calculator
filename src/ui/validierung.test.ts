@@ -1,5 +1,5 @@
+import { describe, expect, it } from '@rstest/core';
 import LZString from 'lz-string';
-import { describe, expect, it } from 'vitest';
 import { csvFeld } from '../core/jahresTabelle';
 import { simuliere } from '../core/simulation';
 import type { Haushalt } from '../core/typen';

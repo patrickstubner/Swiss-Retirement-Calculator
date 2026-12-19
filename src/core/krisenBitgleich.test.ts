@@ -3,7 +3,7 @@
  * Zwei Läufe derselben Eingabe sind bitgleich; die gespeicherte Id, nicht die Listenposition,
  * wählt die Krise. Die Konstanten unten sind der Stand vor der reinen Anzeigeänderung.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueKrisenEinstellungen, neuePerson, standardHaushalt } from '../data/defaults';
 import { KRISEN, krisenNachSchwere, krisenOptionen } from '../data/krisen';
 import { ladeRegeln } from '../rules';

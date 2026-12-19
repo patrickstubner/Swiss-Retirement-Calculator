@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, describe, expect, it, rs } from '@rstest/core';
 import { effektiverHaushalt } from '../core/schaetzwerte';
 import { neuePerson, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
@@ -26,11 +26,13 @@ function nachricht(): RechnungNachricht {
   return { art: 'suche', id: 4, jahr: 2026, monat: 1, haushalt: eff.haushalt, suchModus: 'gemeinsam' };
 }
 
-afterEach(() => vi.unstubAllGlobals());
+afterEach(() => {
+  rs.unstubAllGlobals();
+});
 
 describe('Rechnung im Worker: Abbruch und Ersatz', () => {
   it('ohne Worker: dasselbe Ergebnis im Hauptthread', async () => {
-    vi.stubGlobal('Worker', undefined);
+    rs.stubGlobal('Worker', undefined);
     const n = nachricht();
     const direkt = seitenSuche(n.art === 'suche' ? n.haushalt : haushalt(), regeln, heute, 'gemeinsam');
     const m = await new Promise<RechnungRueckmeldung>((fertig) => {
@@ -45,10 +47,10 @@ describe('Rechnung im Worker: Abbruch und Ersatz', () => {
   });
 
   it('Abbrechen beendet den Worker und verwirft spätere Meldungen', () => {
-    const beendet = vi.fn();
+    const beendet = rs.fn();
     type Dummy = { onmessage: ((e: { data: RechnungRueckmeldung }) => void) | null };
     const halter: { w: Dummy | null } = { w: null };
-    vi.stubGlobal(
+    rs.stubGlobal(
       'Worker',
       class {
         onmessage: ((e: { data: RechnungRueckmeldung }) => void) | null = null;
@@ -62,7 +64,7 @@ describe('Rechnung im Worker: Abbruch und Ersatz', () => {
         }
       },
     );
-    const rueck = vi.fn();
+    const rueck = rs.fn();
     const lauf = starteRechnung(nachricht(), rueck);
     const antwort: RechnungRueckmeldung = {
       art: 'suche',

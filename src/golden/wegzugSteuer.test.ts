@@ -8,7 +8,7 @@
  *    Höhere Steuern senken deshalb die ausgegebene Lebenshaltung, nicht das Vermögen (core/entnahme.ts,
  *    `lebenshaltungFuerEntnahme`). Die Golden-Master-Kennzahlen zeigen nur das Vermögen.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { stufenSteuer } from '../core/quellensteuer';
 import { simuliere } from '../core/simulation';
 import { wegzugsLand } from '../data/laender';

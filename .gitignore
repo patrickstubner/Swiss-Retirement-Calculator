@@ -14,7 +14,7 @@ rr-audit/
 !.env.example
 fortschritt.md
 *.tsbuildinfo
-.vitest-cache/
+.rstest-cache/
 coverage/
 
 # Lokale Code-Index-Ordner (Agent-Tools), nie committen

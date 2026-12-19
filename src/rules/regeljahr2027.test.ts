@@ -6,7 +6,7 @@
  * Was nicht beschlossen ist, führt den Wert 2026 fort und ist «offen» (Hinweis «Fortgeschrieben»).
  * BVG-Mindestzins 2027: 2 % (Bundesratsentscheid 04.11.2026), verifiziert.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { ahvRenteSkala44 } from '../core/ahv';
 import { beitragAusTabelle, neBeitragTabelle } from '../core/neBeitrag';
 import { quellensteuerBundKapital } from '../core/quellensteuer';

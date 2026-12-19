@@ -2,7 +2,7 @@
  * Todesfall-Szenario (Schema 9). Erfundenes Paar «Person A/B», Fantasiezahlen. Regeln und Rechenbeispiele
  * aus MB 3.03 (Stand 1.1.2026), MB 3.01, Art. 19/21 BVG, Art. 24b AHVG; siehe docs/quellen.md Abschnitt 15.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neuePerson, standardHaushalt } from '../data/defaults';
 import { kantonsModellFuer } from '../data/kantone';
 import { ladeRegeln } from '../rules';

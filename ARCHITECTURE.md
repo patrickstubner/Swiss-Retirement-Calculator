@@ -39,6 +39,9 @@ src/ui: Schritte · Auswertung · state.ts (URL #s=… / localStorage, Schema 15
 ## PWA (ab 1.4.0)
 - `manifest.webmanifest`, Icons und Service Worker `sw.js`, beim Build aus `scripts/pwa-lib.mjs` erzeugt. Startseite, Manifest und Icons zuerst aus dem Netz, gehashte Dateien aus dem Cache, Cache pro Version.
 
+## Tests
+- Unit tests run with Rstest (`@rstest/core`) in the Node environment. Config: `rstest.config.ts`.
+
 ## Deploy
 - GitHub Pages bei Push auf main (Build-Job mit Guards, Lint, Typecheck, Tests).
 - `security.yml` (Secret-Scan, Datenschutz, Versionsregel)

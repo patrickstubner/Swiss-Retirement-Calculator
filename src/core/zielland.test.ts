@@ -1,5 +1,5 @@
 /** Steuern im Wohnsitzstaat nach dem Wegzug (core/zielland.ts). Fantasiezahlen. */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { wegzugsLand } from '../data/laender';
 import { stufenSteuer } from './quellensteuer';
 import { type ZiellandEinkommen, ziellandSteuer } from './zielland';

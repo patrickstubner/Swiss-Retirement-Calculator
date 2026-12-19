@@ -31,7 +31,7 @@ Ergebnisse wird keine Haftung übernommen. Nicht-kommerzielles Projekt.
 
 ## Funktionsumfang (Version 1.4)
 
-Aktuelle Version: **1.4.10** (siehe [CHANGELOG](CHANGELOG.md); Versionsregel in [CONTRIBUTING](CONTRIBUTING.md)).
+Aktuelle Version: **1.4.11** (siehe [CHANGELOG](CHANGELOG.md); Versionsregel in [CONTRIBUTING](CONTRIBUTING.md)).
 
 - **Neutrale Standardwerte:** Alle Beträge sind anfangs leer (0) und frei editierbar – keine Beispielvermögen.
   Gesetzliche Werte (z.B. BVG-Mindestzins) und Annahmen (Standard: 7 % Rendite nominal, 2 % Teuerung; eine Annahme, keine Garantie) sind vorbelegt und anpassbar. Der Schnellmodus rechnet mit denselben Annahmen wie «Detailliert» und zeigt sie sichtbar an.
@@ -310,7 +310,7 @@ Voraussetzung: Node.js ≥ 22.12 (siehe `.nvmrc`).
 corepack enable   # einmalig: pnpm in der gepinnten Version
 pnpm install --frozen-lockfile  # Abhängigkeiten installieren
 pnpm run dev       # Entwicklungsserver: http://localhost:3000/Swiss-Retirement-Calculator/
-pnpm test          # Unit-Tests (Vitest)
+pnpm test          # Unit tests (Rstest)
 pnpm run build     # Produktions-Build nach dist/
 pnpm run preview   # Build lokal ansehen
 pnpm run lint      # Biome (Lint + Format-Prüfung)
@@ -319,7 +319,7 @@ pnpm run screenshots -- http://localhost:4173/Swiss-Retirement-Calculator/  # Mo
 node scripts/vorlesen-browsertest.mjs   # Browsertest «Vorlesen» mit gemocktem speechSynthesis (Preview muss laufen; --screenshots)
 ```
 
-Technik: Rsbuild, React, TypeScript (strict), uPlot (Diagramm), lz-string (URL-Zustand), Vitest, Biome.
+Technik: Rsbuild, React, TypeScript (strict), uPlot (Diagramm), lz-string (URL-Zustand), Rstest, Biome.
 Deployment: GitHub Actions → GitHub Pages (`.github/workflows/deploy.yml`, Basis-Pfad `/Swiss-Retirement-Calculator/`).
 
 ### Struktur

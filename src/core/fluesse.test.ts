@@ -2,7 +2,7 @@
  * Zu- und Abflüsse: Bilanz Σ Zuflüsse − Σ Abflüsse = Δ Vermögen (real exakt), Kapitalquellen, Hausverkauf,
  * Entnahmerate, Ereignisse. Erfundene Beispielpersonen, Fantasiezahlen.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import {
   neueAusgaben,
   neuePerson,

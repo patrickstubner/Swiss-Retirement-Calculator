@@ -2,7 +2,7 @@
  * Referenzwerte: Tarif Art. 36 DBG 2026 (VKP AS 2025 579, ESTV). Die Stufenbeträge des
  * Tarifs sind die offiziellen Tabellenwerte; Kapitalleistungen = 1/5 (Art. 38 DBG).
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { ladeRegeln } from '../rules';
 import { dbgEinkommen, dbgKapital, runde5Rp, rundeEinkommen } from './steuern';
 

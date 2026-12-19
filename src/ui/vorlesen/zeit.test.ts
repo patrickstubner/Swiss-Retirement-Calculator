@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { kalibriere, START_ZEICHEN_PRO_SEKUNDE, schaetzeDauer, sprungZiel } from './zeit';
 
 describe('Zeitschätzung', () => {

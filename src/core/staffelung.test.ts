@@ -1,7 +1,7 @@
 /**
  * Staffelung der Kapitalbezüge (Art. 38 DBG; Art. 3 BVV 3; Art. 16 und 12 FZV; Art. 13a BVG). Erfundene Personen.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neuePerson, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { simuliere, staffelZeitplan } from './simulation';

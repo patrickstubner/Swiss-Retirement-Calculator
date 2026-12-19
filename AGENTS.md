@@ -1,7 +1,7 @@
 # AGENTS.md – Swiss Retirement Calculator
 ## Projekt
 - Zweck: Ruhestands- und Vermögensrechner für die Schweiz (AHV, BVG, 3a, Steuern Bund/Kantone, Wegzug). Statische Web-App, rechnet nur lokal.
-- Stack: React 19/TS, Rsbuild, Vitest, Biome, uPlot, lz-string. GitHub Pages.
+- Stack: React 19/TS, Rsbuild, Rstest, Biome, uPlot, lz-string. GitHub Pages.
 - Wichtige Ordner:
   - `src/rules` (Regeldateien pro Jahr + Schema)
   - `data/` (Kantone, Länder, QST, Krisen)

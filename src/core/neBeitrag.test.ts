@@ -1,5 +1,5 @@
 /** Referenzwerte: MB 2.03 Beitragstabelle Nichterwerbstätige 2026. */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { ladeRegeln } from '../rules';
 import { neBefreitDurchEhegatte, neBeitrag, neBeitragTabelle, neBemessung } from './neBeitrag';
 

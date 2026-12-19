@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import pkg from '../package.json';
 import { parseVersion, pruefeVersionsErhoehung, vergleicheVersion } from '../scripts/version-lib.mjs';
 import { APP_VERSION } from './version';

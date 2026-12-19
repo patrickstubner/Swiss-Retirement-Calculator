@@ -1,8 +1,8 @@
 {
   "name": "ch-rentenrechner",
-  "version": "1.4.10",
+  "version": "1.4.11",
   "private": true,
-  "description": "Ruhestandsrechner Schweiz: Ruhestands- und Verm\u00f6gensrechner f\u00fcr die Schweiz (statische Web-App)",
+  "description": "Ruhestandsrechner Schweiz: Ruhestands- und Vermögensrechner für die Schweiz (statische Web-App)",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -12,9 +12,9 @@
     "dev": "rsbuild dev",
     "build": "rsbuild build",
     "preview": "rsbuild preview",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "golden:update": "GOLDEN_UPDATE=1 vitest run src/golden",
+    "test": "rstest",
+    "test:watch": "rstest --watch",
+    "golden:update": "GOLDEN_UPDATE=1 rstest src/golden",
     "typecheck": "tsc --noEmit",
     "lint": "biome check .",
     "format": "biome format --write .",
@@ -30,12 +30,12 @@
     "@biomejs/biome": "^2.6.10",
     "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
+    "@rstest/core": "0.12.6",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "playwright": "^1.65.2",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.2"
+    "typescript": "^7.0.2"
   },
   "repository": {
     "type": "git",

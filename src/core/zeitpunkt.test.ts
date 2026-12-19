@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neuePerson } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import type { Person } from './typen';

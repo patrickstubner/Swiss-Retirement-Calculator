@@ -7,7 +7,7 @@
  * und des Vermögens mit 85 (real, jüngere Person). Die Zahlen werden ausgegeben (für die
  * PR-Beschreibung); die Assertions sind bewusst locker und dokumentieren die Grössenordnung.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neueAuslandRente, neuePerson, neuesWohneigentum, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { effektiverHaushalt } from './schaetzwerte';

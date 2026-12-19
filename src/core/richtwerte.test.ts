@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { KRISEN_DATEN } from '../data/krisen';
 import { richtwerte } from './richtwerte';
 

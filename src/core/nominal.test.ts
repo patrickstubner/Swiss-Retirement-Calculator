@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neuePerson, standardHaushalt } from '../data/defaults';
 import { KRISEN_DATEN, krisenOptionen, mcKrisenPool } from '../data/krisen';
 import { ladeRegeln } from '../rules';

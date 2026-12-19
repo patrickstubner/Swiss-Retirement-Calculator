@@ -1,5 +1,5 @@
 /** Referenzwerte: BSV Beträge 2026, Mitteilungen BV Nr. 167, Art. 16 BVG. */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { ladeRegeln } from '../rules';
 import { bvgAltersgutschrift, bvgAltersgutschriftSatz, bvgKoordinierterLohn, pkLeistung, pkProjektion } from './bvg';
 

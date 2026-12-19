@@ -2,7 +2,7 @@
  * PK-Reglementsalter und Wegzug (Art. 2 Abs. 1bis FZG): Fallunterscheidung aus der Simulation und die
  * Statuszeile beim Feld. Erfundene Beispielperson, Fantasiezahlen.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neuePerson, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { pkWegzugAnzeige } from '../ui/pkWegzugText';

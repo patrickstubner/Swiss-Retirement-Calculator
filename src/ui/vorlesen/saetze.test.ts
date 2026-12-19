@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { MAX_SATZ, teileInSaetze } from './saetze';
 
 const teile = (t: string, max?: number) => teileInSaetze(t, max).map((b) => t.slice(b.von, b.bis));

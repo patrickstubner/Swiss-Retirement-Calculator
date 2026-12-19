@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueGeplanteKrise, neueKrisenEinstellungen } from '../data/defaults';
 import { automatischeKrisenAlsAuswahl } from '../data/krisen';
 import { krisenNachModuswechsel } from './krisenModus';

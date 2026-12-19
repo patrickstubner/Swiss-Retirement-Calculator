@@ -2,7 +2,7 @@
  * Referenzwerte: MB 3.04 (Referenzalter, Kürzungs-/Zuschlagstabellen), Rententabellen 2025
  * (gültig 2026, Skala 44), BSV «Beträge gültig ab 1.1.2026», KS-R AHV 21.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { ladeRegeln } from '../rules';
 import {
   ahv13,

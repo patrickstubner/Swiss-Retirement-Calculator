@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import type { MonteCarloErgebnis } from '../core/montecarlo';
 import { simuliere } from '../core/simulation';
 import { neuePerson, standardHaushalt } from '../data/defaults';

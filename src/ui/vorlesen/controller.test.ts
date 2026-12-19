@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { Vorleser } from './controller';
 import { FakeSynth, fakeUmgebung } from './fake';
 import { planeSaetze } from './plan';

@@ -25,4 +25,4 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile --ignore-scripts
-      - run: REGELJAHR_STRENG=1 pnpm exec vitest run src/rules/regeljahr.test.ts
+      - run: REGELJAHR_STRENG=1 pnpm exec rstest src/rules/regeljahr.test.ts

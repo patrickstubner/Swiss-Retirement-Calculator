@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import json2026 from './2026.json';
 import { ladeRegeln, pruefeRegeln, regelEintraege } from './index';
 

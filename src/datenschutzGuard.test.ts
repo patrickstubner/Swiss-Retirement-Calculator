@@ -2,7 +2,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { hashWort, MAX_HASHES, norm, parseListe, pruefeText, woerter } from '../scripts/datenschutz-lib.mjs';
 
 // Nur erfundene Platzhalter-Wörter: die echte Liste liegt lokal und ist nie Teil der Tests.

@@ -360,7 +360,7 @@ Ausland, Wechselkursrisiko bei Ausgaben in Fremdwährung, gestaffelter Kapitalbe
 | Zahlen | Franken als Zahlen mit Rundung an definierten Stellen (Steuern auf 100 Fr. abrunden usw.); keine Dezimal-Library nötig | Genauigkeit auf Franken genügt |
 | Regeln/Daten | `public/data/rules/2026.json` (Werte + Quelle + Stand), `public/data/history/{ch,us,jp,...}.json`, `public/data/mortality/ch-kohorten.json`; JSON-Schema + Zod-Validierung | Nachvollziehbarkeit, jährliches Update ohne Code |
 | Daten-Build | Node-Skripte in `scripts/` (JST-XLSX → JSON, BFS-PxWeb-API → JSON), einmalig bzw. manuell ausgeführt, Ergebnisse eingecheckt | keine Laufzeitabhängigkeit von externen APIs |
-| Tests | **Vitest** – Unit-Tests pro Regel-Funktion mit Referenzwerten aus offiziellen Tabellen (Rententabellen, Kürzungstabellen, DBG-Tarifbeispiele, NE-Tabelle); Property-Tests (fast-check) für Monotonie; Playwright-Smoke-Test (mobiler Viewport) | Regelkorrektheit ist das Kernversprechen |
+| Tests | **Rstest** – unit tests per rule function with reference values from official tables (pension tables, reduction tables, federal tax examples, non-employed contribution table); Playwright smoke test (mobile viewport) | Rule correctness is the core promise |
 | Qualität | ESLint, Prettier, TypeScript strict, Bundle-Budget (< 200 kB gz ohne Daten) | Wartbarkeit |
 | Deploy | **GitHub Actions**: Lint → Test → Build → `actions/deploy-pages` | Standardweg für Pages |
 | Zustand | URL-Fragment (`#s=` komprimiert mit lz-string, versioniertes Schema) für teilbare Links; localStorage nur nach Opt-in; JSON-Export/-Import | Daten bleiben im Browser; das Fragment wird nicht an den Server gesendet |

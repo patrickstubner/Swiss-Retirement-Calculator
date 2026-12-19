@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, describe, expect, it, rs } from '@rstest/core';
 import { monteCarlo } from '../core/montecarlo';
 import { neuePerson, standardHaushalt } from '../data/defaults';
 import { KRISEN_DATEN, mcKrisenPool } from '../data/krisen';
@@ -32,7 +32,9 @@ const einstellung = {
   bootstrapLand: 'CHE' as const,
 };
 
-afterEach(() => vi.unstubAllGlobals());
+afterEach(() => {
+  rs.unstubAllGlobals();
+});
 
 describe('Monte Carlo: Worker-Nachrichten und Ersatz im Hauptthread', () => {
   it('Fortschritt ändert das Ergebnis nicht (gleicher Seed, gleiche Zahlen wie direkt)', () => {
@@ -82,7 +84,7 @@ describe('Monte Carlo: Worker-Nachrichten und Ersatz im Hauptthread', () => {
   });
 
   it('ohne Worker (Fallback): gleiches Ergebnis im Hauptthread, Fortschritt kommt an', async () => {
-    vi.stubGlobal('Worker', undefined);
+    rs.stubGlobal('Worker', undefined);
     const h = haushalt();
     const direkt = monteCarlo(h, regeln, heute, einstellung, KRISEN_DATEN, mcKrisenPool());
     const meldungen: McRueckmeldung[] = [];
@@ -98,7 +100,7 @@ describe('Monte Carlo: Worker-Nachrichten und Ersatz im Hauptthread', () => {
   });
 
   it('Worker-Start wirft (z. B. blockiert): Fallback im Hauptthread mit gleichem Ergebnis', async () => {
-    vi.stubGlobal(
+    rs.stubGlobal(
       'Worker',
       class {
         constructor() {
@@ -118,7 +120,7 @@ describe('Monte Carlo: Worker-Nachrichten und Ersatz im Hauptthread', () => {
 
   it('Worker meldet onerror: einmaliger Fallback im Hauptthread', async () => {
     let instanz: { onerror: (() => void) | null } | null = null;
-    vi.stubGlobal(
+    rs.stubGlobal(
       'Worker',
       class {
         onmessage: unknown = null;
@@ -144,10 +146,10 @@ describe('Monte Carlo: Worker-Nachrichten und Ersatz im Hauptthread', () => {
   });
 
   it('Abbrechen beendet den Worker und liefert danach keine Meldung mehr', () => {
-    const beendet = vi.fn();
+    const beendet = rs.fn();
     type Dummy = { onmessage: ((e: { data: McRueckmeldung }) => void) | null };
     const halter: { w: Dummy | null } = { w: null };
-    vi.stubGlobal(
+    rs.stubGlobal(
       'Worker',
       class {
         onmessage: ((e: { data: McRueckmeldung }) => void) | null = null;
@@ -161,7 +163,7 @@ describe('Monte Carlo: Worker-Nachrichten und Ersatz im Hauptthread', () => {
         }
       },
     );
-    const rueck = vi.fn();
+    const rueck = rs.fn();
     const lauf = starteMc({ art: 'voll', id: 6, jahr: 2026, monat: 1, haushalt: haushalt(), einstellung }, rueck);
     halter.w?.onmessage?.({ data: { art: 'fortschritt', id: 6, fertig: 10, von: 60 } });
     expect(rueck).toHaveBeenCalledTimes(1);

@@ -5,7 +5,7 @@
  * 2. Liegenschaft in der Schweiz nach dem Wegzug: weiterhin Vermögenssteuer im Kanton
  *    (§ 4 Abs. 1 lit. b, § 5 Abs. 2, § 6 StG ZH; Art. 4 Abs. 1 StHG) zum Satz des gesamten Vermögens.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neuePerson, neuesWohneigentum, standardHaushalt } from '../data/defaults';
 import { kantonsModellFuer } from '../data/kantone';
 import { ladeRegeln } from '../rules';

@@ -5,7 +5,7 @@
  *   also im eigenen Workflow `regeljahr.yml` (wöchentlich und bei Pull Requests, kein Pflicht-Check). So schlägt am
  *   1. Januar nicht jeder Build fehl, aber der Wächter meldet sich sichtbar.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { ladeRegeln, regelJahrStatus, VERFUEGBARE_JAHRE } from './index';
 
 describe('regelJahrStatus', () => {

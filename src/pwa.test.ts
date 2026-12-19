@@ -5,7 +5,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { runInNewContext } from 'node:vm';
-import { afterAll, describe, expect, it, vi } from 'vitest';
+import { afterAll, describe, expect, it, rs } from '@rstest/core';
 import { CACHE_PRAEFIX, precacheListe, swQuelltext } from '../scripts/pwa-lib.mjs';
 import { registriereServiceWorker } from './ui/pwa';
 
@@ -59,7 +59,7 @@ describe('index.html', () => {
 
 describe('Registrierung', () => {
   it('nur im Produktions-Build, relativ zum Scope', () => {
-    const register = vi.fn(() => Promise.resolve());
+    const register = rs.fn(() => Promise.resolve());
     const nav = { serviceWorker: { register } } as unknown as Navigator;
     expect(registriereServiceWorker(nav, false)).toBe(false);
     expect(registriereServiceWorker({} as Navigator, true)).toBe(false);
@@ -108,8 +108,8 @@ function sandbox(version: string, vorhandeneCaches: string[] = []) {
     self: {
       location: { href: `${SCOPE}sw.js` },
       addEventListener: (t: string, f: (e: unknown) => void) => listener.set(t, f),
-      skipWaiting: vi.fn(async () => undefined),
-      clients: { claim: vi.fn(async () => undefined) },
+      skipWaiting: rs.fn(async () => undefined),
+      clients: { claim: rs.fn(async () => undefined) },
     },
     caches: {
       open: async (n: string) => cacheFuer(n),
