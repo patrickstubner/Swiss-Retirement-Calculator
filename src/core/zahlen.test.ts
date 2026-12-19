@@ -1,5 +1,5 @@
 /** SEC-02: Core-Eingänge sind NaN-/Infinity-sicher. */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neuePerson, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import {

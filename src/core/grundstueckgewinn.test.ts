@@ -1,5 +1,5 @@
 /** Grundstückgewinnsteuer ZH (§ 225 StG, ZStB 225.1) und AG (§ 109 StG AG). Erfundene Beispiele. */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { ladeRegeln } from '../rules';
 import { ggstSatzAG, ggstZH, grundstueckgewinnsteuer, volleBesitzjahre } from './grundstueckgewinn';
 

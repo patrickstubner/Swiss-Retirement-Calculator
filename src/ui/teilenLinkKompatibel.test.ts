@@ -1,8 +1,9 @@
 // Vorbereitung RR-7 (nur Tests, kein Produktcode): hält das heutige Verhalten von
 // Teilen-Links fest, damit ein späteres Feld «r» (Regeljahr) und ein Hinweis bei
 // neueren Schemata rückwärtskompatibel eingeführt werden können.
+
+import { describe, expect, it } from '@rstest/core';
 import LZString from 'lz-string';
-import { describe, expect, it } from 'vitest';
 import { standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { dekodiere, kodiere, SCHEMA_VERSION } from './state';

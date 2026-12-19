@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { simuliere } from '../core/simulation';
 import type { Haushalt, JahresZeile, SimulationsErgebnis } from '../core/typen';
 import { neuePerson, standardHaushalt } from '../data/defaults';

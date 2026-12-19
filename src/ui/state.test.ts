@@ -1,5 +1,5 @@
+import { describe, expect, it } from '@rstest/core';
 import LZString from 'lz-string';
-import { describe, expect, it } from 'vitest';
 import { effektiverHaushalt } from '../core/schaetzwerte';
 import type { Haushalt } from '../core/typen';
 import {

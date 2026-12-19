@@ -3,6 +3,11 @@
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach [SemVer](https://semver.org/lang/de/).
 Regel: Jeder Pull Request erhöht die Version in `package.json` (Patch: 1.0.1, 1.0.2 …; grössere Änderungen: Minor: 1.1.0, 1.2.0 …), siehe [CONTRIBUTING](CONTRIBUTING.md).
 
+## [1.4.11] - 2026-12-19
+
+### Changed
+- Replaced the Vitest test runner with `@rstest/core` 0.12.6 so Vite is no longer a transitive dependency. This removes the critical Vite advisory GHSA-p4f5-76q4-ffq7 (CVE-2026-140097) from the lockfile. Test scripts, CI, and test imports now use Rstest. The calculation engine is unchanged. Version bump 1.4.10 → 1.4.11.
+
 ## [1.4.10] - 2026-12-01
 
 ### Changed

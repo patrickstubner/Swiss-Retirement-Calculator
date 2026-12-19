@@ -1,6 +1,6 @@
+import { describe, expect, it } from '@rstest/core';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { describe, expect, it } from 'vitest';
 import { entnahmeAusgaben, normalisiereEntnahme } from '../core/entnahme';
 import { simuliere } from '../core/simulation';
 import type { Haushalt, SimulationsErgebnis } from '../core/typen';

@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { EIGENE_KRISE_ID, type Krise } from '../core/krisen';
 import { KRISEN, type KrisenSchwere, krisenNachSchwere, krisenSchwere } from '../data/krisen';
 import {

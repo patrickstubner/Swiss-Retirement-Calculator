@@ -1,7 +1,7 @@
 /**
  * Wegzug-Vergleich PK/3a (Art. 5, 25f FZG; Art. 3 BVV 3; Art. 96 DBG). Erfundene Person, Fantasiezahlen.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neuePerson, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { quellensteuerKapital } from './quellensteuer';

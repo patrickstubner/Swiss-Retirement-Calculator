@@ -4,7 +4,7 @@
  * - `bvg.mindestzinsVorjahr` verzinst die Schätzung des heutigen PK-Guthabens (bis Vorjahr).
  * Quelle 2027: Bundesratsentscheid 04.11.2026, https://www.bsv.admin.ch/de/newnsb/8DF8zxcfvu7l
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neuePerson } from '../data/defaults';
 import { ladeRegeln, regelEintraege, VERFUEGBARE_JAHRE } from './index';
 

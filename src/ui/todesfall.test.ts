@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { entnahmeAusgaben } from '../core/entnahme';
 import type { Haushalt, Todesfall } from '../core/typen';
 import { neueAusgaben, neuePerson, standardHaushalt } from '../data/defaults';

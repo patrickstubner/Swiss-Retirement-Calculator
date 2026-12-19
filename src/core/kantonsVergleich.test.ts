@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { standardHaushalt } from '../data/defaults';
 import { KANTONE, KAPITAL_KANTONE } from '../data/kantone';
 import { ladeRegeln } from '../rules';

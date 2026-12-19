@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { type AutomatZustand, type Ereignis, LEER, schalte } from './automat';
 
 const lauf = (start: AutomatZustand, ...e: Ereignis[]) => e.reduce(schalte, start);

@@ -2,7 +2,7 @@
  * Schwere der Katalogkrisen: aus data/krisen-historisch.json gerechnet, nicht aus einer Tabelle.
  * Die Sortierung betrifft nur die Auswahl. `KRISEN` und die automatische Abfolge bleiben historisch.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { krisenPfad, maxRealerRueckgang } from '../core/krisen';
 import {
   AUTO_KRISEN_IDS,

@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { anzeigeBereich, bereiteAuf, jahrZuWort, REGELN_ANZAHL, sprechZahl } from './aufbereitung';
 
 const s = (t: string) => bereiteAuf(t).sprech;

@@ -1,4 +1,14 @@
-# STATUS.md – as of 1 December 2026, branch `docs/ahv-13-vat-vote`, base main 01848942 (version 1.4.10)
+# STATUS.md – as of 19 December 2026, branch `cursor/migrate-rstest-ac15`, base main 5c12eda61cec73ecad2d437680972d8a14f19251 (version 1.4.11)
+
+## Update 19 December 2026: migrate Vitest to Rstest (version 1.4.11)
+Branch `cursor/migrate-rstest-ac15`. Tooling change; no calculation or rule-data change.
+- Replaced `vitest` with `@rstest/core` 0.12.6 (published 2026-11-03). Test scripts, `rstest.config.ts`, test imports (`vi` → `rs`), and the `regeljahr` workflow now use Rstest.
+- `vite` and `vitest` are absent from `package.json` and `pnpm-lock.yaml`. This removes critical advisory GHSA-p4f5-76q4-ffq7 (CVE-2026-140097), which entered through `vitest` → `vite@8.3.6`.
+- Added packages: `@rstest/core@0.12.6` (45.5 days old) and transitive `cjs-module-lexer@2.3.0` (74.7 days old). `minimumReleaseAge: 5760` unchanged; no `minimumReleaseAgeExclude`.
+- Node tests keep `testEnvironment: 'node'`. `@rsbuild/plugin-react` is required for the automatic JSX runtime. `output.bundleDependencies: ['uplot']` is required because `Chart.tsx` imports uPlot CSS, which Node cannot load from an externalized package.
+- Baseline and post-migration: 87 files, 1094 passed, 1 skipped. `pnpm run typecheck`, `pnpm run lint` (0 errors), `pnpm test`, `pnpm run build`, and `pnpm audit` (0, with and without `--prod`) passed.
+- Local tools: `rg`, `pnpm`, `npm view` for package ages. Cloud agent used for the migration.
+- Version 1.4.10 → 1.4.11, CHANGELOG, README current-version line, `docs/SECURITY.md`. Docs name only the base commit 5c12eda61cec73ecad2d437680972d8a14f19251.
 
 ## Update 1 December 2026: 13th AHV pension VAT financing vote (version 1.4.10)
 Branch `docs/ahv-13-vat-vote`. Docs only; no app code, no rule-data change, no cloud agent (local tools only).

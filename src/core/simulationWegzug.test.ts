@@ -2,7 +2,7 @@
  * Barauszahlung bei endgültigem Wegzug (Art. 5 Abs. 1 lit. a FZG, Art. 25f FZG,
  * Art. 3 Abs. 2 lit. d BVV 3) und Quellensteuer. Erfundene Beispielperson, Fantasiezahlen.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAusgaben, neuePerson, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { quellensteuerBundKapital, quellensteuerKapital } from './quellensteuer';

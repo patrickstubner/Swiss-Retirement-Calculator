@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { bearbeiteEingabe, formatBetrag, formatLive, gruppiere, parseBetrag, positionNach, TRENNER } from './betrag';
 import { fmtChf, fmtZahl } from './format';
 

@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neuePerson, neuesWohneigentum, standardHaushalt } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { anlagekostenFehlen, eingabeHinweise, kantonFehltHinweis, nurEinePersonWegzug } from './hinweise';

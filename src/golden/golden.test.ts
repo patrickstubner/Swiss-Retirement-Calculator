@@ -5,7 +5,7 @@
  * Deterministisch: Start 1.1. des Regeljahres, keine Krisen, kein Monte Carlo.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { simuliere } from '../core/simulation';
 import { ladeRegeln, VERFUEGBARE_JAHRE } from '../rules';
 import { REFERENZHAUSHALTE } from './referenzhaushalte';

@@ -1,7 +1,7 @@
 /** Sicherheits- und Robustheitstests für das Vorlesen (Dauerregel: Prüfung nach jeder Änderung). */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { bereiteAuf } from './aufbereitung';
 import { planeSaetze } from './plan';
 import { teileInSaetze } from './saetze';

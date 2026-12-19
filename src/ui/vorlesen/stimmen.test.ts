@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { deutscheStimmen, istDeutsch, stimmeId, waehleStimme } from './stimmen';
 
 const v = (name: string, lang: string, lokal = true) => ({ voiceURI: name, name, lang, localService: lokal });

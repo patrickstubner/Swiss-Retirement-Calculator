@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueAhvSchaetzhilfe } from '../data/defaults';
 import { ladeRegeln } from '../rules';
 import { ahvRenteSkala44, mdjeTabellenwert } from './ahv';

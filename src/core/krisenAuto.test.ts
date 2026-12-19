@@ -2,7 +2,7 @@
  * Krisenmodus «Automatisch»: Platzierung, Rotation, Ersetzen statt Addieren (keine Doppelzählung).
  * Erfundene Beispielhaushalte.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from '@rstest/core';
 import { neueKrisenEinstellungen, neuePerson, standardHaushalt } from '../data/defaults';
 import {
   AUTO_KRISEN,

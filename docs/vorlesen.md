@@ -42,4 +42,4 @@ Stand: 30.9.2026 · Quelle: eigene Umsetzung (Web Speech API, MDN «SpeechSynthe
 - Nur `speechSynthesis` des Browsers; kein Netzwerk, keine neuen Abhängigkeiten, CSP unverändert.
 - Gelesen wird nie der Wert eines Formularfelds (`input`, `textarea`, `select`, `contenteditable` sind ausgeschlossen, ebenso Beschriftungen, Knöpfe, Tabellen, Grafiken, `hidden`, `aria-hidden`, `inert`, `data-vorlesen="aus"`).
 - Gespeichert werden höchstens Tempo (aus fester Liste) und Stimmen-Kennung im `localStorage` unter `ruhestandsrechner:vorlesen`, nur bei aktivem Speichern; Ausschalten löscht den Schlüssel.
-- Tests: `npx vitest run src/ui/vorlesen`; Browsertest mit gemocktem `speechSynthesis`: `node scripts/vorlesen-browsertest.mjs` (Preview muss laufen).
+- Tests: `pnpm exec rstest src/ui/vorlesen`; browser test with mocked `speechSynthesis`: `node scripts/vorlesen-browsertest.mjs` (preview must be running).
