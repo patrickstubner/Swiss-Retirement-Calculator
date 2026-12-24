@@ -1,4 +1,10 @@
-# STATUS.md – as of 19 December 2026, branch `cursor/migrate-rstest-ac15`, base main 5c12eda61cec73ecad2d437680972d8a14f19251 (version 1.4.11)
+# STATUS.md – as of 24 December 2026, branch `chore/dependabot-monthly-grouped`, base main cfe62ff9087141d6048d5ba1aa15006281bbd109 (version 1.4.12)
+
+## Update 24 December 2026: Dependabot monthly version updates (version 1.4.12)
+Branch `chore/dependabot-monthly-grouped`. Configuration only; no app code, no rule-data change, no cloud agent (local tools only).
+- `.github/dependabot.yml`: version updates for npm and GitHub Actions run monthly instead of weekly (the `day: monday` field is removed). Minor and patch updates are grouped for GitHub Actions as well. `cooldown.default-days: 4` and the open-pull-request limits are unchanged.
+- Version 1.4.11 → 1.4.12 (required for every non-Dependabot PR), CHANGELOG, README current-version line, line in `docs/SECURITY.md`.
+
 
 ## Update 19 December 2026: migrate Vitest to Rstest (version 1.4.11)
 Branch `cursor/migrate-rstest-ac15`. Tooling change; no calculation or rule-data change.
