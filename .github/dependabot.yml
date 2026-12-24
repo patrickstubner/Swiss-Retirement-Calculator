@@ -1,11 +1,10 @@
-# Abhängigkeiten und GitHub Actions wöchentlich prüfen (Audit S-15). Nur Pull Requests, kein automatisches Mergen.
+# Check dependencies and GitHub Actions monthly (version updates); security updates run continuously. Pull requests only, no automatic merging.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
     cooldown:
       default-days: 4
     open-pull-requests-limit: 5
@@ -15,8 +14,10 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
     cooldown:
       default-days: 4
     open-pull-requests-limit: 5
+    groups:
+      minor-und-patch:
+        update-types: [minor, patch]
