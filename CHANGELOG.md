@@ -3,6 +3,11 @@
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach [SemVer](https://semver.org/lang/de/).
 Regel: Jeder Pull Request erhöht die Version in `package.json` (Patch: 1.0.1, 1.0.2 …; grössere Änderungen: Minor: 1.1.0, 1.2.0 …), siehe [CONTRIBUTING](CONTRIBUTING.md).
 
+## [1.4.13] - 2027-01-01
+
+### Added
+- `AGENTS.md`: prompt cache stability rules for agents to reduce token costs. Version bump 1.4.12 to 1.4.13 (required for every non-Dependabot PR).
+
 ## [1.4.12] - 2026-12-24
 
 ### Changed

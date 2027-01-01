@@ -1,5 +1,11 @@
 # STATUS.md – as of 24 December 2026, branch `chore/dependabot-monthly-grouped`, base main cfe62ff9087141d6048d5ba1aa15006281bbd109 (version 1.4.12)
 
+## Addendum 1 January 2027: prompt cache stability
+Branch `docs/prompt-cache-stability`, based on main `7798a98cc666541b19859e3543431c3ef84b8892`. Documentation only.
+- Done: added the "Prompt cache stability (token saving)" section to `AGENTS.md`. Required version bump from 1.4.12 to 1.4.13, with CHANGELOG.md, README.md and docs/SECURITY.md updates.
+- Open: CI and independent review by Stabschef; merge only the exact approved head.
+- Tools: Git, GitHub CLI (`gh`), ripgrep and gitleaks locally; no cloud agent.
+
 ## Update 24 December 2026: Dependabot monthly version updates (version 1.4.12)
 Branch `chore/dependabot-monthly-grouped`. Configuration only; no app code, no rule-data change, no cloud agent (local tools only).
 - `.github/dependabot.yml`: version updates for npm and GitHub Actions run monthly instead of weekly (the `day: monday` field is removed). Minor and patch updates are grouped for GitHub Actions as well. `cooldown.default-days: 4` and the open-pull-request limits are unchanged.
