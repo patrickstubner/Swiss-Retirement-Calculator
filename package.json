@@ -27,7 +27,7 @@
     "uplot": "^1.6.32"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
     "@rstest/core": "0.12.6",
