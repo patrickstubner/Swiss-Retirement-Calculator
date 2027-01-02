@@ -1,4 +1,9 @@
-# STATUS.md – as of 24 December 2026, branch `chore/dependabot-monthly-grouped`, base main cfe62ff9087141d6048d5ba1aa15006281bbd109 (version 1.4.12)
+# STATUS.md – as of 2 January 2027, branch `feat/pwa-install-button`, base main 090f1d7 (version 1.5.0)
+
+## Update 2 January 2027: PWA install button (version 1.5.0)
+- Done: verified the existing PWA manifest, icons, iOS metadata and service worker. Added an install button (header and footer) with the native prompt for Chromium browsers, a step-by-step guide for iOS and iPadOS, and brief manual help for other browsers. The approved icon is unchanged.
+- Open: CI and independent review by Stabschef; merge only the exact approved head.
+- Tools: Git, GitHub CLI (`gh`), ripgrep, pnpm, Playwright and gitleaks locally; no cloud agent.
 
 ## Addendum 1 January 2027: prompt cache stability
 Branch `docs/prompt-cache-stability`, based on main `7798a98cc666541b19859e3543431c3ef84b8892`. Documentation only.

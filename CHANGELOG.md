@@ -3,6 +3,11 @@
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach [SemVer](https://semver.org/lang/de/).
 Regel: Jeder Pull Request erhöht die Version in `package.json` (Patch: 1.0.1, 1.0.2 …; grössere Änderungen: Minor: 1.1.0, 1.2.0 …), siehe [CONTRIBUTING](CONTRIBUTING.md).
 
+## [1.5.0] - 2027-01-02
+
+### Added
+- Install button in the header and footer: Chrome and Edge open the native installation prompt, and iPhone and iPad show step-by-step instructions for adding the app to the home screen. Other browsers get brief manual instructions in the footer. The entry is hidden when the app is installed or running standalone. Existing PWA manifest, service worker and approved icon are unchanged. Calculations and rule data are unchanged. Version bump 1.4.13 to 1.5.0.
+
 ## [1.4.13] - 2027-01-01
 
 ### Added

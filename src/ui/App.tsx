@@ -6,6 +6,7 @@ import { ladeRegeln, type Regeln, regeljahrBanner } from '../rules';
 import { APP_VERSION } from '../version';
 import { DisclaimerBanner } from './components/Disclaimer';
 import { Segmente } from './components/Felder';
+import { InstallApp } from './components/InstallApp';
 import { anzeigeName, Vergleich, VersionsMarke } from './components/Vergleich';
 import { VersionenLeiste } from './components/Versionen';
 import { darstellungVon } from './darstellung';
@@ -347,6 +348,7 @@ export function App() {
           <div className="kopf__inner">
             <h1>Ruhestandsrechner Schweiz</h1>
             <p className="kopf__frage">Reicht mein Vermögen für den Ruhestand?</p>
+            <InstallApp placement="header" />
           </div>
         </header>
         <div className="inhalt">
@@ -495,6 +497,7 @@ export function App() {
               {regeln.meta.stand} · Keine Cookies, kein Tracking, keine Datenübermittlung. Gespeichert wird nur lokal im
               Browser (abschaltbar ganz oben).
             </p>
+            <InstallApp placement="footer" />
           </footer>
         </div>
         <section className="leiste" aria-label="Navigation und Kurzergebnis">
