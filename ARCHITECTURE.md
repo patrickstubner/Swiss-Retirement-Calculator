@@ -37,6 +37,7 @@ src/ui: Schritte · Auswertung · state.ts (URL #s=… / localStorage, Schema 15
 - Geplant: Regeljahr `r` im Link (ADR-004).
 
 ## PWA (ab 1.4.0)
+- Installation (since 1.5.0): `src/ui/install.ts` captures the browser install prompt at startup; `src/ui/components/InstallApp.tsx` renders the install button and the manual instructions in the header and footer. No network requests and no persistent storage.
 - `manifest.webmanifest`, Icons und Service Worker `sw.js`, beim Build aus `scripts/pwa-lib.mjs` erzeugt. Startseite, Manifest und Icons zuerst aus dem Netz, gehashte Dateien aus dem Cache, Cache pro Version.
 
 ## Tests

@@ -29,10 +29,11 @@ Die Berechnungen beruhen auf vereinfachten Modellen, auf Ihren Eingaben und auf 
 Gesetze, Renten, Steuertarife und Zinsen können sich ändern. Für die Richtigkeit, Vollständigkeit und Aktualität der
 Ergebnisse wird keine Haftung übernommen. Nicht-kommerzielles Projekt.
 
-## Funktionsumfang (Version 1.4)
+## Funktionsumfang (Version 1.5)
 
-Aktuelle Version: **1.4.13** (siehe [CHANGELOG](CHANGELOG.md); Versionsregel in [CONTRIBUTING](CONTRIBUTING.md)).
+Aktuelle Version: **1.5.0** (siehe [CHANGELOG](CHANGELOG.md); Versionsregel in [CONTRIBUTING](CONTRIBUTING.md)).
 
+- **Install the app:** When the browser offers installation, «App installieren» appears in the header and footer. On iPhone and iPad it opens instructions for adding the app to the home screen. Other browsers show brief manual instructions in the footer.
 - **Neutrale Standardwerte:** Alle Beträge sind anfangs leer (0) und frei editierbar – keine Beispielvermögen.
   Gesetzliche Werte (z.B. BVG-Mindestzins) und Annahmen (Standard: 7 % Rendite nominal, 2 % Teuerung; eine Annahme, keine Garantie) sind vorbelegt und anpassbar. Der Schnellmodus rechnet mit denselben Annahmen wie «Detailliert» und zeigt sie sichtbar an.
 - **Vorlesen (Sprachausgabe im Browser):** «Ganze Seite vorlesen» oben, dazu je Abschnitt «▶ Vorlesen» und «ab hier».
